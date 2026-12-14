@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #eef5f1;
+  --color-foreground: #14352b;
+  --color-card: #fff;
+  --color-card-foreground: #14352b;
+  --color-border: #d7e4dc;
+  --color-muted-foreground: #456158;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
